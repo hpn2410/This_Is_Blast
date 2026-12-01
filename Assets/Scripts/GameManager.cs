@@ -11,11 +11,21 @@ public class GameManager : MonoBehaviour
 
     private void Start()
     {
+        if (SoundManager.Instance != null)
+        {
+            SoundManager.Instance.PlayBackground();
+        }
+
         LoadLevel(IsEnableCheat ? level_Index : 0);
     }
 
     public void CompleteCurrentLevel()
     {
+        if (SoundManager.Instance != null)
+        {
+            SoundManager.Instance.PlayContinueButtonEffect();
+        }
+
         if (levelDatabase == null || levelDatabase.levels == null)
         {
             Debug.LogError("Cannot load the next level because the LevelDatabase is missing.");
@@ -51,6 +61,11 @@ public class GameManager : MonoBehaviour
         {
             Debug.LogError($"Level at index {levelIndex} does not have a valid prefab.");
             return;
+        }
+
+        if (SoundManager.Instance != null)
+        {
+            SoundManager.Instance.PlayBackground();
         }
 
         if (currentLevelInstance != null)

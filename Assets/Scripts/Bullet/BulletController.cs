@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class BulletController : MonoBehaviour
 {
-    private float speed = 2000f;
+    private float speed = 200f;
 
     private GameObject target;
     private bool promoteChildrenOnHit;
@@ -33,6 +33,11 @@ public class BulletController : MonoBehaviour
 
         if (Vector3.Distance(transform.position, target.transform.position) <= 0.01f)
         {
+            if (SoundManager.Instance != null)
+            {
+                SoundManager.Instance.PlayBulletHitEffect();
+            }
+
             MultiHitTargetController multiHitTarget = target.GetComponent<MultiHitTargetController>();
 
             if (multiHitTarget != null)

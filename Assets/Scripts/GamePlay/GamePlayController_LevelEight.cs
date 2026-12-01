@@ -154,6 +154,11 @@ public class GamePlayController_LevelEight : MonoBehaviour
 
     private void OnShootButtonClicked(GameObject buttonObject, TargetColor color)
     {
+        if (SoundManager.Instance != null)
+        {
+            SoundManager.Instance.PlayHitButtonShootEffect();
+        }
+
         if (buttonObject == null || shootingButtons.Contains(buttonObject))
         {
             return;
@@ -644,6 +649,11 @@ public class GamePlayController_LevelEight : MonoBehaviour
 
             if (victoryPanel != null)
             {
+                if (SoundManager.Instance != null)
+                {
+                    SoundManager.Instance.PlayEndGameEffect();
+                }
+
                 victoryPanel.SetActive(true);
             }
         }

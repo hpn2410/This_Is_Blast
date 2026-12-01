@@ -91,6 +91,11 @@ public class GamePlayController_Level1 : MonoBehaviour
 
     private void OnLeftButtonClicked()
     {
+        if (SoundManager.Instance != null)
+        {
+            SoundManager.Instance.PlayHitButtonShootEffect();
+        }
+
         MoveButtonToShootPosition(buttonLeft, leftShoot);
 
         if (!isShootingLeft)
@@ -103,6 +108,11 @@ public class GamePlayController_Level1 : MonoBehaviour
 
     private void OnRightButtonClicked()
     {
+        if (SoundManager.Instance != null)
+        {
+            SoundManager.Instance.PlayHitButtonShootEffect();
+        }
+
         MoveButtonToShootPosition(buttonRight, rightShoot);
 
         if (!isShootingRight)
@@ -256,6 +266,11 @@ public class GamePlayController_Level1 : MonoBehaviour
 
             if (victoryPanel != null)
             {
+                if (SoundManager.Instance != null)
+                {
+                    SoundManager.Instance.PlayEndGameEffect();
+                }
+
                 victoryPanel.SetActive(true);
             }
         }

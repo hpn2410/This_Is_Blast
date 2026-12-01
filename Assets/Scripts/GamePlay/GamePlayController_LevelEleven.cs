@@ -184,6 +184,11 @@ public class GamePlayController_LevelEleven : MonoBehaviour
             return;
         }
 
+        if (SoundManager.Instance != null)
+        {
+            SoundManager.Instance.PlayHitButtonShootEffect();
+        }
+
         if (buttonObject == null || shootingButtons.Contains(buttonObject))
         {
             return;
@@ -695,6 +700,11 @@ public class GamePlayController_LevelEleven : MonoBehaviour
 
             if (victoryPanel != null)
             {
+                if (SoundManager.Instance != null)
+                {
+                    SoundManager.Instance.PlayEndGameEffect();
+                }
+
                 victoryPanel.SetActive(true);
             }
         }

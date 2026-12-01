@@ -203,6 +203,11 @@ public class GamePlayController_LevelSixteen : MonoBehaviour
 
     private void OnPairedButtonClicked(GameObject clickedButton)
     {
+        if (SoundManager.Instance != null)
+        {
+            SoundManager.Instance.PlayHitButtonShootEffect();
+        }
+
         Debug.Log($"Level 16 paired button clicked: {(clickedButton == null ? "null" : clickedButton.name)}");
 
         if (clickedButton == null
@@ -275,6 +280,11 @@ public class GamePlayController_LevelSixteen : MonoBehaviour
 
     private void OnShootButtonClicked(GameObject buttonObject, TargetColor color)
     {
+        if (SoundManager.Instance != null)
+        {
+            SoundManager.Instance.PlayHitButtonShootEffect();
+        }
+
         Debug.Log($"Level 16 shoot button clicked: {(buttonObject == null ? "null" : buttonObject.name)}");
 
         if (buttonObject == null || shootingButtons.Contains(buttonObject))
@@ -1098,6 +1108,11 @@ public class GamePlayController_LevelSixteen : MonoBehaviour
 
             if (victoryPanel != null)
             {
+                if (SoundManager.Instance != null)
+                {
+                    SoundManager.Instance.PlayEndGameEffect();
+                }
+
                 victoryPanel.SetActive(true);
             }
         }
