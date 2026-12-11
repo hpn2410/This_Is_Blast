@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: Level_8
   m_EditorClassIdentifier: 
   levelID: 8
-  levelPrefab: {fileID: 5868192407344031409, guid: a558b2259b1adb2408797bffe4133ba1, type: 3}
+  levelPrefab: {fileID: 6901227094977086773, guid: a558b2259b1adb2408797bffe4133ba1, type: 3}

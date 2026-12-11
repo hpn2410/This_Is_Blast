@@ -27,6 +27,7 @@ public class GamePlayController_LevelFour : MonoBehaviour
     [SerializeField] private GameObject victoryPanel;
     [SerializeField] private Button nextLevelBtn;
     [SerializeField] private GameObject blurPanel;
+    [SerializeField] private GameObject handTutorial;
 
     private readonly Dictionary<GameObject, UnityAction> buttonListeners = new Dictionary<GameObject, UnityAction>();
     private readonly HashSet<GameObject> shootingButtons = new HashSet<GameObject>();
@@ -309,6 +310,11 @@ public class GamePlayController_LevelFour : MonoBehaviour
             if (blurPanel != null)
             {
                 blurPanel.SetActive(false);
+            }
+
+            if (handTutorial != null)
+            {
+                handTutorial.SetActive(false);
             }
         }
     }

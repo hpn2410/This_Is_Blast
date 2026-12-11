@@ -10,6 +10,7 @@ public class SoundManager : MonoBehaviour
     [SerializeField] private AudioClip bulletHitEffect;
     [SerializeField] private AudioClip endGameEffect;
     [SerializeField] private AudioClip continueButtonEffect;
+    [SerializeField] private AudioClip addMoneyEffect;
 
     [Header("Volume")]
     [Range(0f, 1f)]
@@ -84,6 +85,11 @@ public class SoundManager : MonoBehaviour
     {
         PlayEffect(continueButtonEffect);
     }
+
+    public void PlayAddMoneyEffect()
+    {
+        PlayEffect(addMoneyEffect);
+    }    
 
     private void PlayEffect(AudioClip clip)
     {

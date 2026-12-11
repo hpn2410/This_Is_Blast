@@ -445,7 +445,6 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 4836191472552899458}
-  - {fileID: 5595760854628077276}
   m_Father: {fileID: 7217159808065185108}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -6617,6 +6616,7 @@ MonoBehaviour:
   victoryPanel: {fileID: 7209420513407045205}
   nextLevelBtn: {fileID: 2853907462904986218}
   blurPanel: {fileID: 390919613826039580}
+  handTutorial: {fileID: 4801853901332451940}
 --- !u!1 &2926483381102197859
 GameObject:
   m_ObjectHideFlags: 0
@@ -8322,6 +8322,7 @@ RectTransform:
   m_Children:
   - {fileID: 7335655209481519200}
   - {fileID: 4419025058506300461}
+  - {fileID: 5595760854628077276}
   m_Father: {fileID: 7217159808065185108}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -11163,12 +11164,12 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4801853901332451940}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 2269256548033678883}
+  m_Father: {fileID: 3699558130137948680}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 9.472875}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
